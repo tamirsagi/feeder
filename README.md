@@ -9,7 +9,7 @@ It ships with eleven default feeds (Claude, Kubernetes, Argo CD, Flink, GitHub, 
 ## Usage
 
 1. Click the menu bar icon to open the feed list (or use the desktop widget).
-2. Pick a provider chip (Claude, AWS, Flink, ...), then a type chip (All, Releases, Status, Security, News).
+2. Pick a provider chip (Claude, AWS, Flink, Kubernetes, GitHub, Argo CD; scroll the chip row sideways to reach the rest), then a type chip (All, Releases, Status, Security, News).
 3. Scroll the list. Unread items have a dot; incidents from status pages show their state (Update, Resolved).
 4. Use the footer to show or hide the desktop widget, refresh, open Settings or quit.
 5. In Settings, add your own RSS 2.0 or Atom feed, rename or recolor feeds, and reorder providers.
