@@ -19,11 +19,16 @@ struct FeederApp: App {
 
 private struct MenuFooter: View {
     @Environment(\.dismiss) private var dismiss
+    @ObservedObject private var keepAwake = KeepAwake.shared
 
     var body: some View {
         HStack(spacing: 14) {
             Button("Show/Hide Widget") { AppDelegate.shared?.toggleWidget() }
             Button("Refresh") { AppModel.shared.refresh() }
+            Button { keepAwake.toggle() } label: {
+                Label("Keep Awake", systemImage: keepAwake.isOn ? "cup.and.saucer.fill" : "cup.and.saucer")
+            }
+            .help(keepAwake.isOn ? "Keep Awake is on: the Mac will not sleep" : "Prevent the Mac from sleeping")
             Spacer()
             Button("Settings…") {
                 dismiss()   // closes the menu-bar popover so it doesn't cover Settings
