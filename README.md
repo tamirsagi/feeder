@@ -4,6 +4,16 @@ A small macOS desktop RSS/Atom reader that behaves like a widget. It floats just
 
 It ships with eleven default feeds (Claude, Kubernetes, Argo CD, Flink, GitHub, AWS) and lets you add any RSS 2.0 or Atom feed.
 
+![Feeder in use: switching providers and types, then scrolling the list](docs/feeder-usage.gif)
+
+## Usage
+
+1. Click the menu bar icon to open the feed list (or use the desktop widget).
+2. Pick a provider chip (Claude, AWS, Flink, ...), then a type chip (All, Releases, Status, Security, News).
+3. Scroll the list. Unread items have a dot; incidents from status pages show their state (Update, Resolved).
+4. Use the footer to show or hide the desktop widget, refresh, open Settings or quit.
+5. In Settings, add your own RSS 2.0 or Atom feed, rename or recolor feeds, and reorder providers.
+
 ## Default feeds, providers and types
 
 The provider is the root. Each feed belongs to a provider (Claude, Kubernetes, ...) and has a type inside it, shown in this order: Releases, Status, Security, News. Custom types sort after these; a feed with no type goes to "Other". Providers appear in the order of their first feed in your list, so you can reorder them in Settings.
