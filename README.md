@@ -46,8 +46,6 @@ open build/Feeder.app
 
 For development: `swift run Feeder`.
 
-Keep Awake (menu bar footer) stops the Mac and display from sleeping while it is on. It is off at every launch.
-
 The app has no Dock icon. Use the menu bar icon to show or hide the desktop widget, refresh, open Settings or quit. Drag the widget to move it and drag its edges to resize it; position and size are remembered.
 
 ## Using it
